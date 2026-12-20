@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<script>
+// 1回目は追加用の画面を出し、2回目から（ホーム画面のアイコン）はそのままアプリへ。画面を出し直すときは住所に ?add
+var key="seen:"+location.pathname, add=location.search==="?add";
+if(!add && (location.hash === "#go" || navigator.standalone || localStorage.getItem(key)))
+  location.replace("https://claude.ai/artifact/5tQgzjwZU1V28dNpSK5Mtx");
+else{ try{ localStorage.setItem(key,"1") }catch(e){} history.replaceState(null, "", location.pathname + "#go") }
+</script>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>メモ帳</title>
+<meta name="apple-mobile-web-app-title" content="メモ帳">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="apple-touch-icon.png">
+<style>
+:root{color-scheme:light dark}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#f2f2f7;color:#1c1c1e;font:16px/1.6 -apple-system,"Hiragino Sans",sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+@media (prefers-color-scheme:dark){body{background:#000;color:#f2f2f7}}
+img{width:112px;height:112px;border-radius:25px}
+h1{margin:0;font-size:30px}
+a{background:#007aff;color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:15px 64px}
+p{margin:0;font-size:13px;color:#8a8a8e}
+</style>
+</head>
+<body>
+<img src="apple-touch-icon.png" alt="">
+<h1>メモ帳</h1>
+<a href="https://claude.ai/artifact/5tQgzjwZU1V28dNpSK5Mtx">開く</a>
+<p>このまま「共有」→「ホーム画面に追加」。次からは直接開きます</p>
+</body>
+</html>
